@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7faf8"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#40b1b7"/><stop offset="1" stop-color="#006a65"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<g transform="rotate(-4 400 300)"><rect x="170" y="120" width="460" height="340" rx="28" fill="url(#card)"/>
+<rect x="170" y="120" width="460" height="340" rx="28" fill="none" stroke="#ffbe94" stroke-width="3" opacity=".8"/>
+<g transform="translate(330,250) scale(0.72)"><path d="M0 -58 L46 -38 V6 C46 38 24 56 0 64 C-24 56 -46 38 -46 6 V-38 Z" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/><path d="M-22 2 l12 12 l24 -28" fill="none" stroke="#ffbe94" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(400,400) scale(0.85)"><g fill="none" stroke-linecap="round" stroke-width="7"><rect x="-62" y="-14" width="62" height="28" rx="14" stroke="#ffffff"/><rect x="0" y="-14" width="62" height="28" rx="14" stroke="#ffbe94"/><path d="M-62 0 H62" stroke="#ffffff" stroke-width="5" opacity=".55"/></g></g>
+<circle cx="560" cy="200" r="34" fill="#ffbe94"/><path d="M546 200 l10 10 l20 -22" fill="none" stroke="#006a65" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="170" y="530" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#006a65">Checked twice, ready to trade</text>
+<text x="170" y="568" font-family="Arial, sans-serif" font-size="21" fill="#00201f" opacity=".65">Verified business &#183; Documents included &#183; Ready today</text>
+</svg>
